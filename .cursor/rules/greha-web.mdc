@@ -1,0 +1,14 @@
+---
+description: Rules for the Greha public website
+alwaysApply: true
+---
+- Match `docs/prototype/greha-prototype.html` exactly (layout, spacing, wording, behaviour; desktop and 390px). If a brief differs from the prototype, the prototype wins, except for the "do not build" list.
+- Stack: Next.js App Router, TypeScript, Tailwind, `@supabase/supabase-js` only. No other libraries (no form library, captcha, email service or UI kit).
+- Fonts: Inter for all text; Playfair Display weight 500 for the home hero heading only (via `next/font`).
+- No login. Use only the publishable key from `.env.local`. NEVER use or ask for the secret / service-role key.
+- Read only from the view `public_properties`. Write only by calling `create_loan_lead` and `create_property_lead` from server route handlers.
+- Never store anything in the browser (no localStorage, sessionStorage, cookies). Never log phone numbers.
+- Never show an owner's name or phone.
+- Colours: #1A0033 purple, #111111 / #2B2B2E / #6B6B70 text, #ECECEC lines, #EB493A coral only inside the logo.
+- Do not build: "Sample website" chip, "Demo:" notes, font switcher, in-browser lead list, sample properties or drawn photos. No "Post a property".
+- Every page has its own title and description, semantic headings, and alt text on every photo.
