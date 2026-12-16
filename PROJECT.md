@@ -42,3 +42,7 @@ npm run build    # check a production build
 - The property page has a six-step enquiry (same steps as the dashboard's New lead form). It posts to `/api/leads/enquiry`, which calls the database function `create_property_lead` (migration 0015 in the CRM project).
 - Apply migration 0015 BEFORE putting this version of the website live. The old 4-argument function is dropped by 0015, so an older website could not send visit requests after that.
 - Localities offered in the form are the ones the published properties are in (visitors cannot read the localities table).
+
+## Vercel settings
+
+Add these two Environment Variables for Production before deploying: NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY (same values as .env.local).
