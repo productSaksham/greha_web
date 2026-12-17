@@ -97,7 +97,7 @@ button, input, select, textarea { font-family: inherit; }
 .home-page { padding-bottom: 96px; }
 
 /* ---------- sections, tabs, property cards ---------- */
-.sec { padding: 84px 0 0; }
+.sec { padding: 116px 0 0; }
 .sh { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: 16px; margin-bottom: 28px; flex-wrap: wrap; }
 .sh h2 { font-size: 38px; letter-spacing: -0.035em; }
 .sh-right { display: flex; gap: 28px; align-items: center; flex-wrap: wrap; }
@@ -302,7 +302,7 @@ input[type=range] { width: 100%; accent-color: var(--pur); height: 4px; }
 
 /* ---------- phone ---------- */
 @media (max-width: 760px) {
-  .sec { padding-top: 56px; }
+  .sec { padding-top: 76px; }
   .sh h2 { font-size: 28px; }
   .grid { grid-template-columns: 1fr; gap: 26px; }
   .wrap { padding: 0 14px; }
