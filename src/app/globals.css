@@ -38,7 +38,7 @@ button, input, select, textarea { font-family: inherit; }
 /* ---------- header ---------- */
 .hdr { position: fixed; top: 0; left: 0; right: 0; z-index: 50; background: transparent; transition: background .2s ease, box-shadow .2s ease; }
 .hdr.solid { background: #fff; box-shadow: 0 1px 0 var(--line); }
-.hbar { max-width: 1320px; margin: 0 auto; height: 72px; padding: 0 28px; display: flex; align-items: center; gap: 28px; }
+.hbar { max-width: 1240px; margin: 0 auto; height: 72px; padding: 0 20px; display: flex; align-items: center; gap: 28px; }
 .brand { display: flex; align-items: center; text-decoration: none; }
 .logo { height: 30px; width: auto; display: block; }
 .nav { display: flex; gap: 2px; margin-left: auto; }
@@ -98,7 +98,7 @@ button, input, select, textarea { font-family: inherit; }
 
 /* ---------- sections, tabs, property cards ---------- */
 .sec { padding: 84px 0 0; }
-.sh { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 28px; flex-wrap: wrap; }
+.sh { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: 16px; margin-bottom: 28px; flex-wrap: wrap; }
 .sh h2 { font-size: 38px; letter-spacing: -0.035em; }
 .sh-right { display: flex; gap: 28px; align-items: center; flex-wrap: wrap; }
 .tabs { display: inline-flex; gap: 26px; margin-bottom: 6px; }
@@ -162,9 +162,9 @@ button, input, select, textarea { font-family: inherit; }
 .contactrow { display: flex; gap: 10px; margin-top: 12px; }
 
 /* ---------- listing pages ---------- */
-.ptitle { padding: 44px 0 6px; }
+.ptitle { padding: 44px 0 6px; text-align: center; }
 .ptitle h1 { font-size: 44px; letter-spacing: -0.04em; }
-.ptitle p { margin: 10px 0 0; color: var(--mut); }
+.ptitle p { margin: 10px auto 0; color: var(--mut); max-width: 620px; }
 .fbar { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 22px 0 8px; }
 .fbar .sel { width: auto; min-width: 150px; }
 .count { color: var(--mut); font-size: 14px; margin: 8px 0 22px; }
@@ -174,8 +174,8 @@ button, input, select, textarea { font-family: inherit; }
 
 /* ---------- home: loans, steps, questions ---------- */
 .lsplit2 { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
-.loans-h { font-size: 44px; letter-spacing: -0.04em; line-height: 1.08; }
-.loans-p { margin: 18px 0 26px; color: var(--mut); max-width: 440px; }
+.loans-h { text-align: center; font-size: 44px; letter-spacing: -0.04em; line-height: 1.08; }
+.loans-p { margin: 18px auto 26px; color: var(--mut); max-width: 440px; text-align: center; }
 .lrows { border-top: 1px solid var(--line); }
 .lrow { display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 24px 4px; border-bottom: 1px solid var(--line); text-decoration: none; color: var(--ink); }
 button.lrow { width: 100%; background: none; border: 0; border-bottom: 1px solid var(--line); text-align: left; font: inherit; cursor: pointer; }
@@ -186,7 +186,7 @@ button.lrow { width: 100%; background: none; border: 0; border-bottom: 1px solid
 .step small { display: block; color: var(--faint); font-size: 13px; letter-spacing: .06em; margin-bottom: 14px; }
 .step h3 { font-size: 22px; margin-bottom: 8px; }
 .step p { margin: 0; color: var(--mut); max-width: 320px; }
-.faq { border-top: 1px solid var(--line); max-width: 860px; }
+.faq { border-top: 1px solid var(--line); max-width: 860px; margin: 0 auto; }
 .faq details { border-bottom: 1px solid var(--line); }
 .faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 22px 2px; font-size: 18px; color: var(--ink); font-weight: 400; }
 .faq summary::-webkit-details-marker { display: none; }
@@ -213,9 +213,9 @@ input[type=range] { width: 100%; accent-color: var(--pur); height: 4px; }
 .lc h3 { font-size: 20px; }
 .lc-s { color: var(--ink); font-weight: 500; font-size: 14.5px; }
 .lc p { margin: 8px 0 16px; color: var(--mut); font-size: 14.5px; flex: 1; }
-.emi-h { font-size: 34px; letter-spacing: -0.035em; line-height: 1.1; }
-.emi-p { margin: 14px 0 0; color: var(--mut); max-width: 420px; }
-.disclaimer { margin-top: 28px; font-size: 12.5px; color: var(--mut); max-width: 640px; line-height: 1.7; }
+.emi-h { text-align: center; font-size: 34px; letter-spacing: -0.035em; line-height: 1.1; }
+.emi-p { margin: 14px auto 0; color: var(--mut); max-width: 420px; text-align: center; }
+.disclaimer { margin-top: 28px; font-size: 12.5px; color: var(--mut); max-width: 640px; margin-left: auto; margin-right: auto; text-align: center; line-height: 1.7; }
 
 /* ---------- call back window ---------- */
 .lmask { position: fixed; inset: 0; z-index: 95; background: rgba(10, 10, 14, .58); display: flex; align-items: center; justify-content: center; padding: 20px; overflow: auto; }

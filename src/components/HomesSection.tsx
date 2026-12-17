@@ -9,11 +9,9 @@ import type { Property } from "@/lib/properties";
 export default function HomesSection({
   sale,
   rent,
-  localities,
 }: {
   sale: Property[];
   rent: Property[];
-  localities: string[];
 }) {
   const [tab, setTab] = useState<"sale" | "rent">("sale");
   const list = tab === "sale" ? sale : rent;
@@ -46,16 +44,6 @@ export default function HomesSection({
           </div>
         ) : (
           <p className="none">No {tab === "sale" ? "homes for sale" : "homes for rent"} to show right now. Please check back soon.</p>
-        )}
-
-        {localities.length > 0 && (
-          <div className="locs">
-            {localities.slice(0, 5).map((l) => (
-              <Link key={l} href={`/${tab === "sale" ? "buy" : "rent"}?cat=residential&loc=${encodeURIComponent(l)}`}>
-                {l}
-              </Link>
-            ))}
-          </div>
         )}
       </div>
     </section>

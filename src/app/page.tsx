@@ -6,7 +6,7 @@ import LenderPartners from "@/components/LenderPartners";
 import LoanButton from "@/components/LoanButton";
 import EmiCalculator from "@/components/EmiCalculator";
 import { LOAN_TYPES } from "@/lib/loans";
-import { getProperties, localitiesOf } from "@/lib/properties";
+import { getProperties } from "@/lib/properties";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -54,7 +54,7 @@ export default async function Home() {
         </div>
       </section>
 
-      <HomesSection sale={sale} rent={rent} localities={localitiesOf(all)} />
+      <HomesSection sale={sale} rent={rent} />
 
       <section className="sec" id="loans">
         <div className="wrap">
