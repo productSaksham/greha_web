@@ -58,10 +58,12 @@ export default async function Home() {
 
       <section className="sec" id="loans">
         <div className="wrap">
+          <div className="sh">
+            <h2>Home loans, made simple.</h2>
+            <p className="sh-p">Tell us what you need and we call you back. We help you pick the right lender and apply, step by step.</p>
+          </div>
           <div className="lsplit2">
             <div>
-              <h2 className="loans-h">Home loans, made simple.</h2>
-              <p className="loans-p">Tell us what you need and we call you back. We help you pick the right lender and apply, step by step.</p>
               <div className="lrows">
                 {LOAN_TYPES.map((t) => (
                   <LoanButton key={t.id} type={t.title} className="lrow">
