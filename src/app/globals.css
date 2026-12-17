@@ -154,8 +154,8 @@ button, input, select, textarea { font-family: inherit; }
 .pill { border: 1px solid var(--bd); background: #fff; border-radius: 999px; padding: 9px 18px; font: 500 14px var(--font-inter), sans-serif; color: var(--ink2); cursor: pointer; }
 .pill:hover { background: var(--hov); }
 .pill.on { border-color: var(--pur); background: var(--pur); color: #fff; }
-.chk { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: var(--mut); font-weight: 400 !important; }
-.chk input { margin-top: 3px; width: 18px; height: 18px; accent-color: var(--pur); }
+.f label.chk, .chk { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: var(--mut); font-weight: 400 !important; }
+.chk input { flex: none; margin: 1px 0 0; width: 18px; height: 18px; accent-color: var(--pur); }
 .card { border: 1px solid var(--line); border-radius: 20px; padding: 24px; background: #fff; }
 .card h3 { font-size: 19px; margin-bottom: 4px; }
 .card p.s { margin: 0 0 16px; color: var(--mut); font-size: 14px; }
