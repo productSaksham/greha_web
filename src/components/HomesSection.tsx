@@ -1,51 +1,35 @@
-"use client";
-
 import Link from "next/link";
-import { useState } from "react";
 import { ArrowIcon } from "./Icons";
 import PropertyCard from "./PropertyCard";
 import type { Property } from "@/lib/properties";
 
-export default function HomesSection({
-  sale,
-  rent,
-}: {
-  sale: Property[];
-  rent: Property[];
-}) {
-  const [tab, setTab] = useState<"sale" | "rent">("sale");
-  const list = tab === "sale" ? sale : rent;
-
+function Row({ id, title, text, href, list }: { id: string; title: string; text: string; href: string; list: Property[] }) {
+  if (!list.length) return null;
   return (
-    <section className="sec" id="homes">
+    <section className="sec" id={id}>
       <div className="wrap">
         <div className="sh">
-          <h2>Find your next home</h2>
-          <div className="sh-right">
-            <div className="tabs" role="tablist">
-              <button role="tab" aria-selected={tab === "sale"} className={tab === "sale" ? "on" : ""} onClick={() => setTab("sale")}>
-                For sale
-              </button>
-              <button role="tab" aria-selected={tab === "rent"} className={tab === "rent" ? "on" : ""} onClick={() => setTab("rent")}>
-                For rent
-              </button>
-            </div>
-            <Link className="link" href={tab === "sale" ? "/buy" : "/rent"}>
-              See all <ArrowIcon />
-            </Link>
-          </div>
+          <h2>{title}</h2>
+          <p className="sh-p">{text}</p>
+          <Link className="link" href={href}>
+            See all <ArrowIcon />
+          </Link>
         </div>
-
-        {list.length ? (
-          <div className="grid">
-            {list.slice(0, 3).map((p) => (
-              <PropertyCard key={p.slug} p={p} />
-            ))}
-          </div>
-        ) : (
-          <p className="none">No {tab === "sale" ? "homes for sale" : "homes for rent"} to show right now. Please check back soon.</p>
-        )}
+        <div className="grid">
+          {list.slice(0, 3).map((p) => (
+            <PropertyCard key={p.slug} p={p} />
+          ))}
+        </div>
       </div>
     </section>
+  );
+}
+
+export default function HomesSection({ sale, rent }: { sale: Property[]; rent: Property[] }) {
+  return (
+    <>
+      <Row id="homes" title="Homes for sale, made to be yours" text="Each one visited and checked by us before it is listed." href="/buy" list={sale} />
+      <Row id="rentals" title="Homes for rent, made for living" text="Rentals we have seen ourselves, with the details checked." href="/rent" list={rent} />
+    </>
   );
 }

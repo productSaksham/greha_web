@@ -414,3 +414,4 @@ input[type=range] { width: 100%; accent-color: var(--pur); height: 4px; }
 .lp-strip img { max-width: 100%; max-height: 36px; width: auto; height: auto; object-fit: contain; }
 .lp-more { margin: 16px 0 0; color: var(--mut); font-size: 14.5px; }
 @media (max-width: 860px) { .lp h2 { font-size: 22px; } .lp-strip { flex-wrap: wrap; justify-content: center; gap: 22px 12px; } .lp-strip li { flex: 0 0 calc(25% - 12px); } .lp-strip img { max-height: 28px; } }
+.sh-p { margin: -6px 0 0; color: var(--mut); max-width: 520px; }
